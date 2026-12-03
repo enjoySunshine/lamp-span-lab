@@ -4,7 +4,8 @@
   "description": "Measure the span between two lamp ports",
   "main": "index.js",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "verify:records": "node verify/lamp-span-records.cjs"
   },
   "license": "MIT",
   "dependencies": {
