@@ -1,0 +1,14 @@
+{
+  "name": "lamp-span-lab",
+  "version": "1.0.0",
+  "description": "Measure the span between two lamp ports",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/helpers": "7.5.1",
+    "@turf/invariant": "7.5.1"
+  }
+}
